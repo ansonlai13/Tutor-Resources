@@ -1,0 +1,263 @@
+\documentclass[11pt,addpoints]{exam}
+\usepackage{amsfonts,amssymb,amsmath, amsthm}
+\usepackage{graphicx}
+\usepackage{systeme}
+\usepackage{pgf,tikz,pgfplots}
+\pgfplotsset{compat=1.15}
+\usepgfplotslibrary{fillbetween}
+\usepackage{mathrsfs}
+\usetikzlibrary{arrows}
+\usetikzlibrary{calc}
+
+\marksnotpoints
+\bracketedpoints
+
+\pagestyle{headandfoot}
+
+\firstpageheader{2025-2026 S.2 2nd Term Uniform Test\\ MATHEMATICS}{}{Name: \underline{\hspace{2in}} (\quad)}
+
+\runningheader{S.2 Mathematics UT}{}{Page \thepage\ of \numpages}
+\runningheadrule
+
+\firstpagefooter{}{}{}
+\runningfooter{}{}{}
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{6in}{
+\textbf{INSTRUCTIONS}
+\begin{itemize}
+    \item[1.] Write your name, class and class number in the spaces provided on this cover.
+    \item[2.] This paper consists of Section A (Multiple-choice) and Section B (Long Questions). Attempt \textbf{ALL} questions.
+    \item[3.] Write your answers in the spaces provided. 
+    \item[4.] Unless otherwise specified, all working must be clearly shown.
+    \item[5.] Unless otherwise specified, numerical answers should be either exact or correct to 3 significant figures.
+\end{itemize}
+}}}
+\end{center}
+
+\vspace{0.5cm}
+\noindent \textbf{\Large Section A: Multiple-choice Questions (20 marks)} \\
+\noindent \textit{Choose the best answer for each question. Each question carries 2 marks.}
+\vspace{0.3cm}
+
+\begin{questions} %------------------------------------------
+
+\question[2] A bag is sold at a discount of $20\%$ on its marked price and the profit percentage is $20\%$. If the cost price is $\$C$, find the marked price in terms of $C$.
+\begin{choices}
+\choice $\$1.5C$
+\choice $\$1.2C$
+\choice $\$0.96C$
+\choice $\$1.44C$
+\end{choices}
+\vspace{0.2cm}
+
+\question[2] The length and width of a rectangle are increased by $20\%$ and decreased by $10\%$ respectively. Find the percentage change in its area.
+\begin{choices}
+\choice $+8\%$
+\choice $+10\%$
+\choice $+12\%$
+\choice $+2\%$
+\end{choices}
+\vspace{0.2cm}
+
+\question[2] Expand $(2x - y + 1)(2x - y - 1)$.
+\begin{choices}
+\choice $4x^2 - y^2 - 1$
+\choice $4x^2 - 4xy + y^2 - 1$
+\choice $4x^2 + y^2 - 1$
+\choice $4x^2 - 4xy - y^2 - 1$
+\end{choices}
+\vspace{0.2cm}
+
+\newpage
+
+\question[2] Factorize $x^2 - 6x + 9 - 16y^2$.
+\begin{choices}
+\choice $(x - 3 - 4y)(x - 3 + 4y)$
+\choice $(x + 3 - 4y)(x + 3 + 4y)$
+\choice $(x - 3 - 16y)(x - 3 + 16y)$
+\choice $(x - 3 - 4y)^2$
+\end{choices}
+\vspace{0.2cm}
+
+\question[2] In $\triangle ABC$, $AB = 6\text{ cm}$, $BC = 8\text{ cm}$ and $AC = 10\text{ cm}$. Find the shortest distance from $B$ to $AC$.
+\begin{choices}
+\choice $2.4\text{ cm}$
+\choice $4.8\text{ cm}$
+\choice $5\text{ cm}$
+\choice $7.2\text{ cm}$
+\end{choices}
+\vspace{0.2cm}
+
+\question[2] It is given that $\triangle PQR \sim \triangle XYZ$. If the ratio of the perimeter of $\triangle PQR$ to that of $\triangle XYZ$ is $2 : 3$, and the area of $\triangle PQR$ is $16\text{ cm}^2$, find the area of $\triangle XYZ$.
+\begin{center}
+\begin{tikzpicture}[scale=0.8, thick]
+    \draw (0,0) coordinate (Q) -- (4,0) coordinate (R) -- (1,3) coordinate (P) -- cycle;
+    \node[below left] at (Q) {$Q$};
+    \node[below right] at (R) {$R$};
+    \node[above] at (P) {$P$};
+    \begin{scope}[shift={(6,0)}, scale=0.66]
+        \draw (0,0) coordinate (Y) -- (4,0) coordinate (Z) -- (1,3) coordinate (X) -- cycle;
+        \node[below left] at (Y) {$Y$};
+        \node[below right] at (Z) {$Z$};
+        \node[above] at (X) {$X$};
+    \end{scope}
+\end{tikzpicture}
+\end{center}
+\begin{choices}
+\choice $24\text{ cm}^2$
+\choice $36\text{ cm}^2$
+\choice $48\text{ cm}^2$
+\choice $64\text{ cm}^2$
+\end{choices}
+\vspace{0.2cm}
+
+\question[2] Simplify $\displaystyle\frac{a^3 b^{-2}}{(a^{-1} b)^2}$, and express your answer with positive indices.
+\begin{choices}
+\choice $\displaystyle\frac{a^5}{b^4}$
+\choice $\displaystyle\frac{a^4}{b^4}$
+\choice $a^5 b^4$
+\choice $\displaystyle\frac{a}{b^4}$
+\end{choices}
+\vspace{0.2cm}
+
+\question[2] If $x$ and $y$ are non-zero numbers such that $\displaystyle\frac{2x - 3y}{x + 2y} = \frac{1}{4}$, find $x : y$.
+\begin{choices}
+\choice $2 : 1$
+\choice $1 : 2$
+\choice $7 : 2$
+\choice $4 : 1$
+\end{choices}
+\vspace{0.2cm}
+
+\newpage
+
+\question[2] The base radius of a solid right circular cone is doubled and its height is reduced by $50\%$. The volume of the new cone is
+\begin{choices}
+\choice the same as the original.
+\choice increased by $50\%$.
+\choice increased by $100\%$.
+\choice increased by $200\%$.
+\end{choices}
+\vspace{0.2cm}
+
+\question[2] Find the value of $x$ if $2\cos(x + 10^\circ) = 1$, where $0^\circ < x < 80^\circ$.
+\begin{choices}
+\choice $20^\circ$
+\choice $40^\circ$
+\choice $50^\circ$
+\choice $60^\circ$
+\end{choices}
+\vspace{0.5cm}
+
+
+\newpage %---------------------------------------------------
+
+\noindent \textbf{\Large Section B: Long Questions (40 marks)} \\
+\noindent \textit{Answer ALL questions in this section. Show your steps clearly.}
+\vspace{0.3cm}
+
+% Q1: Factorization & Simplification (Hard)
+\question[6] 
+\begin{parts}
+\part[1] Factorize $m^2 - 4mn + 4n^2$.
+\vspace{\stretch{0.5}}
+\part[2] Factorize $m^2 - 4mn + 4n^2 - 25k^2$.
+\vspace{\stretch{1}}
+\part[3] Hence, or otherwise, evaluate $2024^2 - 4(2024)(12) + 4(12)^2 - 25(400)^2$ without using a calculator.
+\vspace{\stretch{1.5}}
+\end{parts}
+
+% Q2: Similarity Proof & Area (Hard)
+\question[8]
+In $\triangle ABC$, $D$ is a point on $AB$ and $E$ is a point on $AC$ such that $\angle ADE = \angle ACB$.
+\begin{parts}
+\part[3] Prove that $\triangle ADE \sim \triangle ACB$.
+\vspace{\stretch{1.5}}
+\part[3] If $AD = 4\text{ cm}$, $DB = 5\text{ cm}$ and $AE = 3\text{ cm}$, find the length of $EC$.
+\vspace{\stretch{1.5}}
+\part[2] Find the ratio of the area of $\triangle ADE$ to the area of the quadrilateral $BCED$.
+\vspace{\stretch{1}}
+\end{parts}
+
+\newpage %---------------------------------------------------
+
+% Q3: Percentages - Advanced Word Problem
+\question[8]
+A car costs $\$C$. Mr. Chan marks the price of the car at $40\%$ above its cost. He then sells the car to a customer at a discount of $15\%$ on the marked price.
+\begin{parts}
+\part[2] Express the selling price of the car in terms of $C$.
+\vspace{\stretch{1}}
+\part[3] It is given that Mr. Chan makes a profit of $\$22,800$ from the sale. Find the value of $C$.
+\vspace{\stretch{1.5}}
+\part[3] Later, Mr. Chan sells another identical car. This time, he wants to make a profit of exactly $25\%$ on the cost. Find the discount percentage he should offer on the marked price.
+\vspace{\stretch{1.5}}
+\end{parts}
+
+% Q4: Trigonometry & Pythagoras
+\question[8]
+A hot air balloon $B$ is flying vertically above a point $P$ on the ground. Ann and Ben are standing at points $X$ and $Y$ respectively on the same horizontal ground such that $X, P,$ and $Y$ form a straight line. The angle of elevation of $B$ from $X$ is $45^\circ$, and the angle of elevation of $B$ from $Y$ is $30^\circ$. The distance between $X$ and $P$ is $60\text{ m}$.
+\begin{parts}
+\part[2] Find the height of the balloon, $BP$.
+\vspace{\stretch{1}}
+\part[2] Find the distance $PY$.
+\vspace{\stretch{1}}
+\part[2] Find the straight-line distance between Ann and the balloon, $BX$.
+\vspace{\stretch{1.5}}
+\part[2] Find the distance between Ann and Ben, $XY$.
+\vspace{\stretch{1}}
+\end{parts}
+
+\newpage %---------------------------------------------------
+
+% Q5: Solid Geometry (3D) & Pythagoras (Challenging)
+\question[10]
+A solid right pyramid $V-ABCD$ has a square base $ABCD$ of side length $12\text{ cm}$. The slant edge (the distance from the vertex $V$ to any corner of the base) is $10\text{ cm}$. Let $M$ be the point of intersection of the diagonals $AC$ and $BD$. 
+\begin{center}
+\begin{tikzpicture}[scale=0.7, thick]
+    % 定義點
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (4,0);
+    \coordinate (C) at (5,1.5);
+    \coordinate (D) at (1,1.5);
+    \coordinate (V) at (2.5, 4.5);
+    \coordinate (M) at (2.5, 0.75); % 底面中心
+
+    % 畫可見的實線邊
+    \draw (A) -- (B) -- (C) -- (V) -- (A);
+    \draw (B) -- (V);
+    
+    % 畫被遮擋的虛線邊 (Dashed)
+    \draw[dashed] (C) -- (D) -- (A);
+    \draw[dashed] (D) -- (V);
+    
+    % 畫底面對角線 (Dotted) 同 高度
+    \draw[dotted, thin] (A) -- (C);
+    \draw[dotted, thin] (B) -- (D);
+    \draw[dotted, thick] (V) -- (M);
+    
+    % 標籤
+    \node[below left] at (A) {$A$};
+    \node[below right] at (B) {$B$};
+    \node[right] at (C) {$C$};
+    \node[above left] at (D) {$D$};
+    \node[above] at (V) {$V$};
+    \node[below, yshift=-0.1cm] at (M) {$M$};
+\end{tikzpicture}
+\end{center}
+\begin{parts}
+\part[2] Find the length of $AM$, leaving your answer in surd form.
+\vspace{\stretch{1}}
+\part[3] Find the vertical height of the pyramid, $VM$, leaving your answer in surd form.
+\vspace{\stretch{1.5}}
+\part[2] Find the volume of the pyramid.
+\vspace{\stretch{1}}
+\part[3] Find the total surface area of the pyramid.
+\vspace{\stretch{2}}
+\end{parts}
+
+\end{questions}
+
+\end{document}
